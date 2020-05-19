@@ -1,5 +1,5 @@
-## Installation and Configuration
+## Installation
 
-## Run the Switch
+## Configuration
 
 ## Test the Switch
