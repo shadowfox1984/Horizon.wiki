@@ -1,2 +1,1 @@
-Horizon Payment Switch
-Official Wiki
+Horizon Payment Switch: Official Wiki
