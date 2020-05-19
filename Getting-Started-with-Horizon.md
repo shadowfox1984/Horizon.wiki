@@ -1,5 +1,5 @@
 ## Installation and Configuration
 
-## Run the app
+## Run the Switch
 
 ## Test the Switch
