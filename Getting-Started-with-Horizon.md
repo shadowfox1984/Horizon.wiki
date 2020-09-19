@@ -11,6 +11,6 @@ $ cd [url]/Horizon-master/Source
 $ python3 main.py
 ```
 
-## Configuration
+## Installation and Configuration
 
 ## Test the Switch
