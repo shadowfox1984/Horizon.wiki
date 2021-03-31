@@ -1,7 +1,7 @@
 
 Welcome to Horizon Project's Wiki!
 
-
+Technical and specialized information related to Horizon project is classified into two general categories of documents and diagrams.
 
 ## Documents
 * [Destributed Open Banking Theory (DOBT)](https://github.com/mahyaresteki/Horizon/blob/master/Documentation/Distributed_Open_Banking_Theory.pdf)
