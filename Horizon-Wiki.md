@@ -1,5 +1,7 @@
 
-# Welcome to Horizon Project's Wiki!
+Welcome to Horizon Project's Wiki!
+
+
 
 ## Documents
 * [Destributed Open Banking Theory (DOBT)](https://github.com/mahyaresteki/Horizon/blob/master/Documentation/Distributed_Open_Banking_Theory.pdf)
