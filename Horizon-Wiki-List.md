@@ -9,3 +9,6 @@ Technical and specialized information related to Horizon project is classified i
 
 ## Diagrams
 * [Entity Relationship Diagram (ERD)](https://github.com/mahyaresteki/Horizon/blob/master/Documentation/UML/Entity_Relationship_Diagram.svg)
+* [Data Partitioning Model](https://github.com/mahyaresteki/Horizon/blob/master/Documentation/UML/Data_Partitioning_Model.png)
+* [Network Architecture Diagram](https://github.com/mahyaresteki/Horizon/blob/master/Documentation/UML/Network_Architecture_Diagram.png)
+* [Software Architecture Diagram](https://github.com/mahyaresteki/Horizon/blob/master/Documentation/UML/Software_Architecture_Diagram.png)
