@@ -1,4 +1,4 @@
-1. (Project Schema)[https://github.com/mahyaresteki/Horizon/blob/master/3-HorizonModeling/HorizonUml/out/Architecture/ProjectSchemaDiagram.png]
+1. (Project Schema) [https://github.com/mahyaresteki/Horizon/blob/master/3-HorizonModeling/HorizonUml/out/Architecture/ProjectSchemaDiagram.png]
 2. (Environments for Development)[https://github.com/mahyaresteki/Horizon/blob/master/3-HorizonModeling/HorizonUml/out/Architecture/EnvironmentsForDevelopmentProgress.png]
 3. (Component Diagram)[https://github.com/mahyaresteki/Horizon/blob/master/3-HorizonModeling/HorizonUml/out/Component/CompanentDiagram.png]
 4. (Deployment Diagram)[https://github.com/mahyaresteki/Horizon/blob/master/3-HorizonModeling/HorizonUml/out/Deployment/DeploymentDiagram.png]
