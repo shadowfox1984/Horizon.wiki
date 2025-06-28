@@ -19,4 +19,4 @@ Therefore, the Horizon project is a humanitarian research activity aimed at crea
 ## Simultaneous Development of Worldview and System
 Philosophies, mindsets, worldviews, and systems are developed simultaneously in Horizon Research Project (HRP). Because there is no guarantee that previous social attitudes are correct. Horizon is a free and open source project that focuses on more than just developing a tool or system. When you want to provide solutions to improve social conditions, you cannot base it on the mistakes of current schools and philosophies.
 
-**Therefore, it is recommended to study the documentation of the mindsets before conducting a technical review of the project.**
+Therefore, it is recommended to study the documentation of the mindsets before conducting a technical review of the project.
