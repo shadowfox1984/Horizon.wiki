@@ -21,5 +21,8 @@ Philosophies, mindsets, worldviews, and systems are developed simultaneously in 
 
 Therefore, it is recommended to study the documentation of the mindsets before conducting a technical review of the project.
 
+## Modeling over coding
+Given the experiences of large projects such as BIAN (in the development of centralized banking systems) and the increasing advancement of artificial intelligence, modeling over coding is preferred in the Horizon project. Development technologies and programming languages ​​may face a decline in audience or become obsolete over time. In the world of information technology, nothing is absolute and immortality has no special meaning. However, a correct modeling can make it easy to switch from one technology to another and even make it possible to develop a project with artificial intelligence. Therefore, in the Horizon project, most of the time is spent on developing the correct modeling.
+
 ## Tortoise instead of Hare
 The development of the Horizon project initially started with one person and there is an awareness that attracting and long-term cooperation with volunteer developers will not always be an easy task. Therefore, continuity and perseverance in continuing the project path have been recognized as more important than rapid development. As a result, the Horizon project team prefers the role of the tortoise to the hare in the software development speed competition. This work model is based on the "Kaizen" philosophy.
