@@ -16,5 +16,5 @@ Therefore, the Horizon project is a humanitarian research activity aimed at crea
 
 **_"It is always possible to produce a good application software. But time is running out to improve people's living conditions."_**
 
-## Simultaneous development of worldview and system
+## Simultaneous Development of Worldview and System
 Philosophies, mindsets, worldviews, and systems are developed simultaneously in Horizon Research Project (HRP). Because there is no guarantee that previous social attitudes are correct. Horizon is a free and open source project that focuses on more than just developing a tool or system. When you want to provide solutions to improve social conditions, you cannot base it on the mistakes of current schools and philosophies.
