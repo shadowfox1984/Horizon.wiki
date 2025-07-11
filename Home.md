@@ -37,7 +37,7 @@ Horizon will be developed by ZURVAN research team which is managed by [Mahyar Es
 
 In the Middle Persian language ([Pahlavi](https://en.wikipedia.org/wiki/Middle_Persian)), "ZURVAN" means God of time and destiny.
 
-## Use of AI Assistants
+## AI Assistants
 As part of the Horizon project development, AI assistants were used to improve the quality and efficiency of both content creation and design tasks. The following tools were utilized:
 
 ### ChatGPT – AI Assistant for Content Writing
