@@ -1,6 +1,6 @@
 Welcome to the Horizon wiki!
 
-## List of Documentations:
+## List of Documentations
 Below is a list of technical documentation for the project. This information is being completed and developed. By clicking on each of them, you can view the details of the technical document.
 1. [Mindsets](https://github.com/mahyaresteki/Horizon/wiki/1.-Mindsets)
 2. [Main Structure of The System](https://github.com/mahyaresteki/Horizon/wiki/2.-Main-Structure-of-The-System)
