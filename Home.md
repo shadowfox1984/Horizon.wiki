@@ -28,7 +28,7 @@ Therefore, it is recommended to study the documentation of the mindsets before c
 ### Modeling Over Coding (MOC Strategy)
 Given the experiences of large projects such as BIAN (in the development of centralized banking systems) and the increasing advancement of artificial intelligence, modeling over coding is preferred in the Horizon project. Development technologies and programming languages ​​may face a decline in audience or become obsolete over time. In the world of information technology, nothing is absolute and immortality has no special meaning. However, a correct modeling can make it easy to switch from one technology to another and even make it possible to develop a project with artificial intelligence. Therefore, in the Horizon project, most of the time is spent on developing the correct modeling. 
 
-To better understanding this strategy, please study the following link.
+To better understanding this strategy, please study the following references.
 
 1. [Model-Driven Engineering (MDE)](https://en.wikipedia.org/wiki/Model-driven_engineering)
 2. [Model-Based Design (MBD)](https://en.wikipedia.org/wiki/Model-based_design)
