@@ -52,6 +52,7 @@ The list of technical documentation for the project is as follows:
 ## Modeling Tools
 1. **Modeling Language:** Horizon system is modeled in [UML 2.0](https://en.wikipedia.org/wiki/Unified_Modeling_Language) format by [PlantUML](https://plantuml.com/).
 2. **Prototyping:** the project is prototyped by [Pencil](https://pencil.evolus.vn/) application.
+2. **Documentating:** All documentation for this project has been produced using [LibreOffice](https://www.libreoffice.org/) software in the form of [ODT](https://en.wikipedia.org/wiki/OpenDocument) files. This format of text files helps to improve the level of freedom of use of the documentation and the possibility of their continuous updating in the long term.
 
 ## AI Assistants
 As part of the Horizon project development, AI assistants were used to improve the quality and efficiency of both content creation and design tasks. The following tools were utilized:
