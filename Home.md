@@ -40,7 +40,7 @@ The development of the Horizon project initially started with one person and the
 Based on definitions of [Lawrence Berkeley	National	Laboratory](https://www.sjsu.edu/people/fred.prochaska/courses/ScWk170/s0/Basic-vs.-Applied-Research.pdf), this project is an **"applied research"**.
 
 ## Research Team
-Horizon will be developed by ZURVAN research team which is managed by [Mahyar Esteki](https://www.linkedin.com/in/shadowfox/) (ShadowFox).
+Horizon will be developed by ZURVAN research team which is managed by [Mahyar Esteki](https://www.linkedin.com/in/shadowfox/) (**ShadowFox**).
 
 In the Middle Persian language ([Pahlavi](https://en.wikipedia.org/wiki/Middle_Persian)), "ZURVAN" means God of time and destiny.
 
