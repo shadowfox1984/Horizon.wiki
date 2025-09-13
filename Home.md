@@ -3,12 +3,12 @@ Welcome to the Horizon wiki!
 ## List of Documents
 Below is a list of technical documentation for the project. This information is being completed and developed. By clicking on each of them, you can view the details of the technical document.
 1. [Mindsets](https://github.com/mahyaresteki/Horizon/wiki/1.-Mindsets)
-2. [Main Structure of The System](https://github.com/mahyaresteki/Horizon/wiki/2.-Main-Structure-of-The-System)
-3. [Architecture Diagrams](https://github.com/mahyaresteki/Horizon/wiki/3.-Architecture-Diagrams)
-4. [Data Model Diagrams](https://github.com/mahyaresteki/Horizon/wiki/4.-Data-Model-Diagrams)
-5. [Use Case Diagrams](https://github.com/mahyaresteki/Horizon/wiki/5.-Use-Case-Diagrams)
-6. [Wireframes](https://github.com/mahyaresteki/Horizon/wiki/6.-Wireframes)
-7. [API Documentation](https://github.com/mahyaresteki/Horizon/wiki/7.-API-Documentation)
+2. [Main Structure of The System](https://github.com/shadowfox1984/Horizon/wiki/2.-Main-Structure-of-The-System)
+3. [Architecture Diagrams](https://github.com/shadowfox1984/Horizon/wiki/3.-Architecture-Diagrams)
+4. [Data Model Diagrams](https://github.com/shadowfox1984/Horizon/wiki/4.-Data-Model-Diagrams)
+5. [Use Case Diagrams](https://github.com/shadowfox1984/Horizon/wiki/5.-Use-Case-Diagrams)
+6. [Wireframes](https://github.com/shadowfox1984/Horizon/wiki/6.-Wireframes)
+7. [API Documentation](https://github.com/shadowfox1984/Horizon/wiki/7.-API-Documentation)
 
 ## Story of the Project
 At first, the Horizon project was supposed to be a platform for the production of a payment switch with high flexibility. It was decided that any development method and pattern that seems inefficient should be investigated before using or rejecting it. But then something strange happened! During the research, it was found that current development methods in most cases ignore the human rights of developers in order to achieve maximum efficiency.
