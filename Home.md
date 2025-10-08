@@ -89,3 +89,9 @@ For the project’s visual identity, Recraft (an AI-powered design tool) was use
 * Refine and finalize the logo based on iterative AI-generated suggestions
 Recraft enabled the team to experiment with visual directions and produce a logo that represents Horizon’s mission and identity.
 
+## Project Additional Info
+### Current Status
+This project is currently in the research and documentation phase. No coding tasks are open yet.
+
+### How to Contribute
+At this stage, contributions are welcome in the form of research, documentation, and theoretical discussion.
