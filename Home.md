@@ -11,7 +11,7 @@ Below is a list of technical documentation for the project. This information is 
 7. [API Documentation](https://github.com/shadowfox1984/Horizon/wiki/7.-API-Documentation)
 
 ## Project Overview
-Horizon System is a lightweight yet integrated Enterprise Project Management (EPM) platform designed to oversee and evaluate organizational projects across three key dimensions: financial performance, team productivity, and employee well-being.
+Horizon System is a lightweight yet integrated **Enterprise Project Management (EPM)** platform designed to oversee and evaluate organizational projects across three key dimensions: financial performance, team productivity, and employee well-being.
 
 By collecting and analyzing real-time data from workflows, contracts, and employee activity, Horizon delivers a comprehensive understanding of how projects are managed and how they affect both operational outcomes and human satisfaction.
 
