@@ -4,11 +4,10 @@ Welcome to the Horizon wiki!
 Below is a list of technical documentation for the project. This information is being completed and developed. By clicking on each of them, you can view the details of the technical document.
 1. [Mindsets](https://github.com/mahyaresteki/Horizon/wiki/1.-Mindsets)
 2. [Architecture of The System](https://github.com/shadowfox1984/Horizon/wiki/2.-Architecture-of-The-System)
-3. [Architecture Diagrams](https://github.com/shadowfox1984/Horizon/wiki/3.-Architecture-Diagrams)
-4. [Data Model Diagrams](https://github.com/shadowfox1984/Horizon/wiki/3.-Data-Model-Diagrams)
-5. [Use Case Diagrams](https://github.com/shadowfox1984/Horizon/wiki/4.-Use-Case-Diagrams)
-6. [Wireframes](https://github.com/shadowfox1984/Horizon/wiki/5.-Wireframes)
-7. [API Documentation](https://github.com/shadowfox1984/Horizon/wiki/6.-API-Documentation)
+3. [Data Model Diagrams](https://github.com/shadowfox1984/Horizon/wiki/3.-Data-Model-Diagrams)
+4. [Use Case Diagrams](https://github.com/shadowfox1984/Horizon/wiki/4.-Use-Case-Diagrams)
+5. [Wireframes](https://github.com/shadowfox1984/Horizon/wiki/5.-Wireframes)
+6. [API Documentation](https://github.com/shadowfox1984/Horizon/wiki/6.-API-Documentation)
 
 ## Project Overview
 Horizon System is a lightweight yet integrated **Enterprise Project Management (EPM)** platform designed to oversee and evaluate organizational projects across three key dimensions: financial performance, team productivity, and employee well-being.
