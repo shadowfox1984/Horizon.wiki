@@ -88,6 +88,13 @@ For the project’s visual identity, Recraft (an AI-powered design tool) was use
 * Refine and finalize the logo based on iterative AI-generated suggestions
 Recraft enabled the team to experiment with visual directions and produce a logo that represents Horizon’s mission and identity.
 
+### NotebookLM – AI Assistant for Multimedia Documentation
+To make the project’s theoretical materials more engaging and easier to study, NotebookLM was used to generate audio and video summaries of the Horizon documentation. This tool helped:
+* Transform dense textual content into accessible multimedia formats
+* Provide narrated explanations for complex conceptual materials
+* Enhance user engagement and learning efficiency through multimodal presentation
+NotebookLM enabled the project to bridge the gap between analytical depth and intuitive understanding, supporting both accessibility and immersion in Horizon’s key mindsets.
+
 ## Project Additional Info
 ### Current Status
 This project is currently in the research and documentation phase. No coding tasks are open yet.
