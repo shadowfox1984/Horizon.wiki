@@ -61,9 +61,7 @@ The development of the Horizon project initially started with one person and the
 Based on definitions of [Lawrence Berkeley	National	Laboratory](https://www.sjsu.edu/people/fred.prochaska/courses/ScWk170/s0/Basic-vs.-Applied-Research.pdf), this project is an **"applied research"**.
 
 ## Research Team
-Horizon will be developed by ZURVAN research team which is managed by [Mahyar Esteki](https://www.linkedin.com/in/shadowfox/) (**Code Name: ShadowFox**).
-
-In the [Middle Persian language](https://en.wikipedia.org/wiki/Middle_Persian), "ZURVAN" means God of time and destiny.
+Horizon Project are developing by [Mahyar Esteki](https://www.linkedin.com/in/shadowfox/) (**Code Name: ShadowFox**). Moreover, New volunteer developers are welcome to join the project.
 
 ## Modeling Tools
 1. **Modeling Language:** Horizon system is modeled in [UML 2.0](https://en.wikipedia.org/wiki/Unified_Modeling_Language) format by [PlantUML](https://plantuml.com/).
