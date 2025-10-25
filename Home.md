@@ -63,7 +63,7 @@ Based on definitions of [Lawrence Berkeley	National	Laboratory](https://www.sjsu
 ## Research Team
 Horizon will be developed by ZURVAN research team which is managed by [Mahyar Esteki](https://www.linkedin.com/in/shadowfox/) (**ShadowFox**).
 
-In the Middle Persian language ([Pahlavi](https://en.wikipedia.org/wiki/Middle_Persian)), "ZURVAN" means God of time and destiny.
+In the [Middle Persian language](https://en.wikipedia.org/wiki/Middle_Persian), "ZURVAN" means God of time and destiny.
 
 ## Modeling Tools
 1. **Modeling Language:** Horizon system is modeled in [UML 2.0](https://en.wikipedia.org/wiki/Unified_Modeling_Language) format by [PlantUML](https://plantuml.com/).
